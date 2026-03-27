@@ -1,0 +1,5 @@
+tk
+Pillow
+PyPDF2
+python-docx
+pycryptodome
